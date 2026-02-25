@@ -126,7 +126,7 @@ Let's discuss how I can help bring your vision to life!
 
 ## 📞 Get in Touch
 
-- **🌐 Portfolio**: [samkktechnologies.netlify.app](https://master--samkktechnologies.netlify.app/)
+- **🌐 Portfolio**: [samkkamauportfolio.netlify.app/](https://samkkamauportfolio.netlify.app/)
 - **📧 Email**: [Available upon request]
 - **📍 Location**: Kenya (Remote work available globally)
 - **⏰ Response Time**: Within 24 hours
